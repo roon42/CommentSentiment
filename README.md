@@ -4,7 +4,7 @@ This project is a user-friendly tool that automatically fetches comments from an
 
 ---
 
-## How to Run the Project (Spoon-Feeding Instructions)
+## How to Run the Project
 
 Follow these simple steps to get the application running on your computer:
 
